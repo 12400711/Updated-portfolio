@@ -6,7 +6,7 @@ export const site = {
   github: 'https://github.com/12400711',
   
   photo: '/profile.jpeg',
-  cvUrl: '/Moheb-Yani-CV.pdf',
+  cvUrl: '/Moheb Yani - Front-End React Developer Resume.pdf',
 }
 export const navLinks = [
   { id: 'home', label: 'Home' }, { id: 'about', label: 'About' }, { id: 'skills', label: 'Skills' },
