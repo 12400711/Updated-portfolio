@@ -2,11 +2,10 @@
 
 A responsive, animated personal portfolio for a React frontend developer based in Cairo, Egypt. It has a dark editorial look with a light mode, a working contact form, and project case studies.
 
-<!-- Add a screenshot at docs/preview.png, then uncomment:
-![Portfolio preview](docs/preview.png)
--->
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/37c05e89-8ae9-4d7e-8846-1a6dc7e3e651" />
 
-**Live site:** add your deployed URL here after publishing.
+
+**Live site:** https://updated-portfolio-iota-taupe.vercel.app/
 
 ## Features
 
