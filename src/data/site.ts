@@ -5,8 +5,8 @@ export const site = {
   linkedin: 'https://linkedin.com/in/moheb-yani-730681219',
   github: 'https://github.com/12400711',
   
-  photo: 'public/profile.jpeg' as string,
-  cvUrl: 'public/Moheb Yani - Front-End React Developer Resume.pdf' as string,
+  photo: '/profile.jpeg',
+  cvUrl: '/Moheb-Yani-CV.pdf',
 }
 export const navLinks = [
   { id: 'home', label: 'Home' }, { id: 'about', label: 'About' }, { id: 'skills', label: 'Skills' },
